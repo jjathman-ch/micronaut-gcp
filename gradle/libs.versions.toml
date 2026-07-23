@@ -1,5 +1,5 @@
 [versions]
-micronaut = "5.1.9"
+micronaut = "5.1.10"
 managed-google-auth-library-oauth2http = "1.49.0"
 managed-google-functions-framework-api = "2.0.2"
 managed-google-function-invoker = "2.0.1"
@@ -30,7 +30,7 @@ micronaut-rxjava3 = "4.1.0"
 micronaut-serde = "3.1.0"
 micronaut-servlet = "6.1.0"
 micronaut-tracing = "8.2.0"
-micronaut-discovery = "5.0.0"
+micronaut-discovery = "5.1.0"
 micronaut-validation = "5.1.0"
 
 # Micronaut
